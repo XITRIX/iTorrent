@@ -19,7 +19,8 @@ actor LiveActivityService {
         disposeBag.bind {
 #if canImport(ActivityKit)
             TorrentService.shared.updateNotifier
-                .sink { [unowned self] updateModel in
+                .sink { [weak self] updateModel in
+                    guard let self else { return }
                     // Acquire execution time before the publisher's next subscriber
                     // can stop the download's background service.
                     let needsDismissal = updateModel.handle.map {
@@ -28,7 +29,7 @@ actor LiveActivityService {
                     let backgroundTask = needsDismissal ? LiveActivityBackgroundTask() : nil
                     Task {
                         defer { backgroundTask?.end() }
-                        await updateLiveActivity(with: updateModel)
+                        await self.updateLiveActivity(with: updateModel)
                     }
                 }
 #endif

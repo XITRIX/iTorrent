@@ -44,8 +44,8 @@ private extension RssSearchViewModel {
             Publishers.combineLatest(rssItems, $searchQuery.throttle(for: 0.5, scheduler: DispatchQueue.global(qos: .userInitiated), latest: true)) { models, searchQuery in
                 Self.filter(models: models, by: searchQuery)
             }
-            .sink { [unowned self] values in
-                reload(values)
+            .uiSink { [weak self] values in
+                self?.reload(values)
             }
         }
     }
@@ -68,7 +68,8 @@ private extension RssSearchViewModel {
                         vm = RssChannelItemCellViewModel()
                     }
 
-                    vm.prepare(with: .init(rssModel: model, selectAction: { [unowned self, weak vm] in
+                    vm.prepare(with: .init(rssModel: model, selectAction: { [weak self, weak vm] in
+                        guard let self else { return }
                         setSeen(true, for: model)
                         vm?.isNew = false
                         vm?.isReaded = true

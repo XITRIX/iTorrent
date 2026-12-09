@@ -47,10 +47,11 @@ private extension RssDetailsViewController {
 
     func binding() {
         disposeBag.bind {
-            viewModel.$title.uiSink { [unowned self] text in
-                title = text
+            viewModel.$title.uiSink { [weak self] text in
+                self?.title = text
             }
-            viewModel.$downloadType.uiSink { [unowned self] downloadType in
+            viewModel.$downloadType.uiSink { [weak self] downloadType in
+                guard let self else { return }
                 downloadButtonContainer.isHidden = downloadType == nil
                 downloadButton.setTitle(downloadType?.title, for: .normal)
                 downloadButton.isEnabled = downloadType != .added

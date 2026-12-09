@@ -22,7 +22,7 @@ class ProxyPreferencesViewModel: BasePreferencesViewModel {
 private extension ProxyPreferencesViewModel {
     func binding() {
         disposeBag.bind {
-            preferences.$proxyAuthRequired.sink(receiveValue: { [unowned self] _ in reload() })
+            preferences.$proxyAuthRequired.sink { [weak self] _ in self?.reload() }
         }
     }
 

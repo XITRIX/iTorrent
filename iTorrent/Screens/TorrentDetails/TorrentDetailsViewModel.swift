@@ -31,8 +31,8 @@ class TorrentDetailsViewModel: BaseCollectionViewModelWith<TorrentHandle>, @unch
         trackReload()
 
         disposeBag.bind {
-            torrentHandle.removePublisher.sink { [unowned self] _ in
-                dismissSignal.send()
+            torrentHandle.removePublisher.sink { [weak self] _ in
+                self?.dismissSignal.send()
             }
 
             sequentialModel.$isOn.removeDuplicates().sink { [unowned self] value in
@@ -43,8 +43,9 @@ class TorrentDetailsViewModel: BaseCollectionViewModelWith<TorrentHandle>, @unch
                 torrentHandle.setFirstLastPriorityDownload(value)
             }
 
-            $storageError.removeDuplicates().sink { [unowned self] error in
-                runOnMainThreadIfNeeded { [self] in
+            $storageError.removeDuplicates().sink { [weak self] error in
+                runOnMainThreadIfNeeded { [weak self] in
+                    guard let self else { return }
                     downloadPathModel.accessories = error ?
                         [
                             .image(.init(systemName: "exclamationmark.triangle.fill"), options: .init(tintColor: .systemRed)),

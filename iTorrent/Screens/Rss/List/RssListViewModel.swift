@@ -85,13 +85,14 @@ private extension RssListViewModel {
     func setup() {
         Task { [rssProvider] in try await rssProvider.fetchUpdates() }
         disposeBag.bind {
-            rssProvider.$rssModels.sink { [unowned self] models in
+            rssProvider.$rssModels.sink { [weak self] models in
+                guard let self else { return }
                 var sections: [MvvmCollectionSectionModel] = []
                 defer { self.sections = sections }
 
                 sections.append(.init(id: "rss", items: models.map { model in
-                    RssFeedCellViewModel(with: .init(rssModel: model, selectAction: { [unowned self] in
-                        navigate(to: RssChannelViewModel.self, with: model, by: .show)
+                    RssFeedCellViewModel(with: .init(rssModel: model, selectAction: { [weak self] in
+                        self?.navigate(to: RssChannelViewModel.self, with: model, by: .show)
                     }))
                 }))
             }

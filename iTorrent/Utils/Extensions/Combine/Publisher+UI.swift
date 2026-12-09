@@ -11,7 +11,8 @@ import Foundation
 //@MainActor
 extension Publisher where Self.Failure == Never {
 
-    /// Attaches a subscriber with closure-based behavior to a publisher that never fails and receives on Main Thread if needed.
+    /// Attaches a subscriber that receives values on the main queue.
+    /// Canceling the subscription discards delivery that is still queued.
     ///
     /// Use ``Publisher/sink(receiveValue:)`` to observe values received by the publisher and print them to the console. This operator can only be used when the stream doesn’t fail, that is, when the publisher’s ``Publisher/Failure`` type is <doc://com.apple.documentation/documentation/Swift/Never>.
     ///
@@ -34,11 +35,7 @@ extension Publisher where Self.Failure == Never {
     /// - parameter receiveValue: The closure to execute on receipt of a value.
     /// - Returns: A cancellable instance, which you use when you end assignment of the received value. Deallocation of the result will tear down the subscription stream.
     public func uiSink(receiveValue: @escaping ((Self.Output) -> Void)) -> AnyCancellable {
-        sink { value in
-            runOnMainThreadIfNeeded {
-                receiveValue(value)
-            }
-        }
+        receive(on: UIScheduler.shared).sink(receiveValue: receiveValue)
     }
 }
 

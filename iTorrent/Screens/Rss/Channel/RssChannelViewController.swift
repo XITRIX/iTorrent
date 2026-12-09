@@ -84,8 +84,8 @@ private extension RssChannelViewController {
 
     func binding() {
         disposeBag.bind {
-            viewModel.$title.sink { [unowned self] text in
-                title = text
+            viewModel.$title.uiSink { [weak self] text in
+                self?.title = text
             }
         }
 

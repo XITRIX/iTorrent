@@ -6,6 +6,7 @@
 //
 
 import AVKit
+import Combine
 import MvvmFoundation
 import QuickLook
 import UIKit
@@ -212,14 +213,15 @@ private extension TorrentFilesViewController {
             return
         }
 
-        Task {
-            let filePlayable = await checkFilePlayable(url: url)
+        Task { [weak self, weak cell] in
+            let filePlayable = await Self.checkFilePlayable(url: url)
             let fileVLCPlayable = await VLCPlayerViewModel.canOpenInVLC(url, timeoutMilliseconds: 300) != nil
+            guard let self, viewIfLoaded?.window != nil else { return }
 
             // Allow to choose be
             guard filePlayable && fileVLCPlayable else {
                 if filePlayable {
-                    playerAction(start: startIndex)
+                    playerAction(url: url)
                     return
                 }
 
@@ -228,31 +230,37 @@ private extension TorrentFilesViewController {
                     return
                 }
 
-                previewAction(start: startIndex)
+                previewAction(fileIndex: fileIndex)
                 return
             }
 
             let alert = UIAlertController(title: %"details.files.previewMode", message: nil, preferredStyle: .actionSheet)
-            alert.addAction(.init(title: %"details.files.quickLookPreview", style: .default) { [self] _ in
-                previewAction(start: startIndex)
+            alert.addAction(.init(title: %"details.files.quickLookPreview", style: .default) { [weak self] _ in
+                self?.previewAction(fileIndex: fileIndex)
             })
             if filePlayable {
-                alert.addAction(.init(title: %"details.files.mediaPlayerPreview", style: .default) { [self] _ in
-                    playerAction(start: startIndex)
+                alert.addAction(.init(title: %"details.files.mediaPlayerPreview", style: .default) { [weak self] _ in
+                    self?.playerAction(url: url)
                 })
             }
             if fileVLCPlayable {
-                alert.addAction(.init(title: %"details.files.vlcMediaPlayerPreview", style: .default) { [self] _ in
-                    vlcPlayerAction(url: url, index: fileIndex)
+                alert.addAction(.init(title: %"details.files.vlcMediaPlayerPreview", style: .default) { [weak self] _ in
+                    self?.vlcPlayerAction(url: url, index: fileIndex)
                 })
             }
             alert.addAction(.init(title: %"common.cancel", style: .cancel))
 
-            alert.popoverPresentationController?.sourceView = cell
-            alert.popoverPresentationController?.sourceRect = cell.bounds
+            let anchor: UIView = if let cell, cell.window != nil { cell } else { view }
+            alert.popoverPresentationController?.sourceView = anchor
+            alert.popoverPresentationController?.sourceRect = anchor.bounds
 
             present(alert, animated: true)
         }
+    }
+
+    func previewAction(fileIndex: Int) {
+        guard let index = viewModel.filesForPreview.firstIndex(where: { $0.index == fileIndex }) else { return }
+        previewAction(start: index)
     }
 
     func previewAction(start startIndex: Int) {
@@ -262,14 +270,12 @@ private extension TorrentFilesViewController {
         present(vc, animated: true)
     }
 
-    func playerAction(start startIndex: Int) {
+    func playerAction(url: URL) {
         do {
             try AVAudioSession.sharedInstance().setCategory(.playback, options: [])
             try AVAudioSession.sharedInstance().setActive(true)
         } catch {}
 
-        let path = viewModel.filesForPreview[startIndex].path
-        let url = viewModel.downloadPath.appending(path: path)
         let player = AVPlayer(url: url)
         let playerController = AVPlayerViewController.resolve()
         playerController.canStartPictureInPictureAutomaticallyFromInline = true
@@ -299,15 +305,15 @@ private extension TorrentFilesViewController {
         viewModel.navigate(to: VLCPlayerViewModel.self, with: .init(url: url, torrentPair: (viewModel.torrentHandle, index)), by: .present(wrapInNavigation: true, from: nil, style: .fullScreen))
     }
 
-    func checkFilePlayable(url: URL) async -> Bool {
-        let disposeBag = DisposeBag()
+    static func checkFilePlayable(url: URL) async -> Bool {
         let player = AVPlayer(url: url)
-
-        return await withCheckedContinuation { continuation in
-            player.currentItem?.publisher(for: \.status).sink { status in
-                guard status != .unknown else { return }
-                continuation.resume(returning: status == .readyToPlay)
-            }.store(in: disposeBag)
+        guard let item = player.currentItem else { return false }
+        defer { withExtendedLifetime(player) {} }
+        let resolvedStatuses = item.publisher(for: \.status, options: [.initial, .new])
+            .filter { $0 != .unknown }
+        for await status in resolvedStatuses.values {
+            return status == .readyToPlay
         }
+        return false
     }
 }

@@ -21,16 +21,16 @@ class BasePreferencesViewController<VM: BasePreferencesViewModel>: BaseViewContr
         navigationItem.largeTitleDisplayMode = .never
 
         disposeBag.bind {
-            viewModel.title.sink { [unowned self] title in
-                self.title = title
+            viewModel.title.uiSink { [weak self] title in
+                self?.title = title
             }
 
-            viewModel.sections.sink { [unowned self] sections in
-                collectionView.sections.send(sections)
+            viewModel.sections.uiSink { [weak collectionView] sections in
+                collectionView?.sections.send(sections)
             }
 
-            viewModel.dismissSelection.sink { [unowned self] _ in
-                collectionView.diffDataSource.deselectItems()
+            viewModel.dismissSelection.uiSink { [weak collectionView] _ in
+                collectionView?.diffDataSource.deselectItems()
             }
         }
 

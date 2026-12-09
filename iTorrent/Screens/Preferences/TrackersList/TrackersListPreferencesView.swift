@@ -22,9 +22,11 @@ class TrackersListPreferencesViewModel: BaseViewModel, ObservableObject, @unchec
                 PreferencesStorage.shared.isTrackersAutoaddingEnabled = value
             }
 
-            trackersListService.trackerSources.uiSink { [unowned self] values in
+            trackersListService.trackerSources.uiSink { [weak self] values in
+                guard let self else { return }
+
                 withAnimation {
-                    sorces = Array(values.values)
+                    self.sorces = Array(values.values)
                 }
             }
         }

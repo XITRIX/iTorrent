@@ -130,16 +130,18 @@ private class CustomColorPickerViewController: UIColorPickerViewController {
             guard let sheet = sheetPresentationController else { return }
             sheet.prefersGrabberVisible = true
 
-            sheet.detents = [.custom(resolver: { [unowned self] context in
+            sheet.detents = [.custom(resolver: { [weak self] context in
+                guard let self else { return nil }
                 let height = preferredContentSize.height
                 return min(height, context.maximumDetentValue)
             })]
 
-            publisher(for: \.preferredContentSize).sink(receiveValue: { _ in
+            publisher(for: \.preferredContentSize).uiSink { [weak sheet] _ in
+                guard let sheet else { return }
                 sheet.animateChanges {
                     sheet.invalidateDetents()
                 }
-            }).store(in: disposeBag)
+            }.store(in: disposeBag)
         }
 #endif
     }

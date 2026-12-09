@@ -23,16 +23,12 @@ class RssListViewController<VM: RssListViewModel>: BaseCollectionViewController<
 #endif
 
         disposeBag.bind {
-            viewModel.$sections.sink { [unowned self] sections in
-                collectionView.diffDataSource.applyModels(sections)
+            viewModel.isRemoveAvailable.uiSink { [weak self] available in
+                self?.removeButton.isEnabled = available
             }
 
-            viewModel.isRemoveAvailable.sink { [unowned self] available in
-                removeButton.isEnabled = available
-            }
-
-            collectionView.$selectedIndexPaths.receive(on: DispatchQueue.main).sink { [unowned self] _ in
-                reloadItems()
+            collectionView.$selectedIndexPaths.receive(on: DispatchQueue.main).sink { [weak self] _ in
+                self?.reloadItems()
             }
 
             collectionView.diffDataSource.didReorderCells.sink { [unowned self] transaction in
@@ -42,13 +38,13 @@ class RssListViewController<VM: RssListViewModel>: BaseCollectionViewController<
                 viewModel.reorderItems(transaction.finalSnapshot.itemIdentifiers(inSection: firstSection).map { $0.viewModel })
             }
 
-            viewModel.isEmpty.sink { [unowned self] isEmpty in
+            viewModel.isEmpty.uiSink { [weak self] isEmpty in
                 if #available(iOS 17.0, *) {
                     var config = UIContentUnavailableConfiguration.empty()
                     config.image = .icRss
                     config.text = %"rssSearch.empty.title"
                     config.secondaryText = %"rssfeed.empty.subtitle"
-                    contentUnavailableConfiguration = isEmpty ? config : nil
+                    self?.contentUnavailableConfiguration = isEmpty ? config : nil
                 }
             }
         }

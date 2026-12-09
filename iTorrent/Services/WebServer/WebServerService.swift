@@ -116,7 +116,8 @@ private extension WebServerService {
                 .combineLatest(commonBinding)
                 .combineLatest(preferences.$isWebServerEnabled)
                 .combineLatest(preferences.$webServerPort)
-                .sink { [unowned self] _ in
+                .sink { [weak self] _ in
+                    guard let self else { return }
                     Task.detached(priority: .utility) { await self.refreshWebServerState() }
                 }
 
@@ -124,17 +125,20 @@ private extension WebServerService {
                 .combineLatest(commonBinding)
                 .combineLatest(preferences.$isWebDavServerEnabled)
                 .combineLatest(preferences.$webDavServerPort)
-                .sink { [unowned self] _ in
+                .sink { [weak self] _ in
+                    guard let self else { return }
                     Task.detached(priority: .utility) { await self.refreshWebDavServerState() }
                 }
 
             NotificationCenter.default.publisher(for: UIApplication.didEnterBackgroundNotification)
-                .sink { [unowned self] _ in
+                .sink { [weak self] _ in
+                    guard let self else { return }
                     Task.detached(priority: .utility) { await self.invalidateBackgroundState(true) }
                 }
 
             NotificationCenter.default.publisher(for: UIApplication.willEnterForegroundNotification)
-                .sink { [unowned self] _ in
+                .sink { [weak self] _ in
+                    guard let self else { return }
                     Task.detached(priority: .utility) { await self.invalidateBackgroundState(false) }
                 }
         }
@@ -175,8 +179,8 @@ private extension WebServerService {
                     backgroundService.$isRunningPublisher
                         // Wait a bit to allow unbind before triggering on going foreground
                         .debounce(for: 0.1, scheduler: DispatchQueue.main)
-                        .sink { [unowned self] isRunning in
-                            guard !isRunning else { return }
+                        .sink { [weak self] isRunning in
+                            guard let self, !isRunning else { return }
                             suspendServers()
                             backgroundDisposeBag = nil
                         }

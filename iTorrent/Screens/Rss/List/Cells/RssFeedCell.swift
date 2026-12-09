@@ -22,24 +22,27 @@ class RssFeedCell<VM: RssFeedCellViewModel>: MvvmCollectionViewListCell<VM> {
 
     override func setup(with viewModel: VM) {
         disposeBag.bind {
-            viewModel.$title.uiSink { [unowned self] title in
-                titleLabel.text = title
+            viewModel.$title.uiSink { [weak self] title in
+                self?.titleLabel.text = title
             }
-            viewModel.$description.uiSink { [unowned self] description in
+            viewModel.$description.uiSink { [weak self] description in
+                guard let self else { return }
                 descriptionLabel.text = description
                 descriptionLabel.isHidden = description.isEmpty
             }
-            viewModel.$newCounter.uiSink { [unowned self] newCounter in
+            viewModel.$newCounter.uiSink { [weak self] newCounter in
+                guard let self else { return }
                 newCounterLabel.text = "\(newCounter)"
                 newCounterLabel.superview?.isHidden = newCounter == 0
             }
-            viewModel.$feedLogo.uiSink { [unowned self] logo in
-                feedLogoImageView.image = logo
+            viewModel.$feedLogo.uiSink { [weak self] logo in
+                self?.feedLogoImageView.image = logo
             }
             editButton.tapPublisher.uiSink { _ in
                 viewModel.openPreferences()
             }
-            viewModel.popoverPreferenceNavigationTransaction.uiSink { [unowned self] from, to in
+            viewModel.popoverPreferenceNavigationTransaction.uiSink { [weak self] from, to in
+                guard let self else { return }
 //                let nvc = UINavigationController.resolve()
 //                let target = nvc
                 let target = to

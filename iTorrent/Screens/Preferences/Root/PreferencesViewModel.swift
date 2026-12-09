@@ -28,8 +28,8 @@ private extension PreferencesViewModel {
         disposeBag.bind {
             preferences.$backgroundMode
                 .receive(on: .main)
-                .sink { [unowned self] _ in
-                    reload()
+                .sink { [weak self] _ in
+                    self?.reload()
                 }
         }
     }

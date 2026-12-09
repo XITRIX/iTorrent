@@ -25,33 +25,34 @@ class TorrentDetailsViewController<VM: TorrentDetailsViewModel>: BaseCollectionV
         navigationItem.largeTitleDisplayMode = .never
 
         disposeBag.bind {
-            viewModel.dismissSignal.sink { [unowned self] _ in
+            viewModel.dismissSignal.uiSink { [weak self] _ in
+                guard let self else { return }
                 guard !((splitViewController as? BaseSplitViewController)?.showEmptyDetail() ?? false)
                 else { return }
 
                 pop(animated: true, sender: self)
             }
 
-            viewModel.shareAvailable.sink { [unowned self] available in
-                shareButton.isEnabled = available
+            viewModel.shareAvailable.uiSink { [weak self] available in
+                self?.shareButton.isEnabled = available
             }
 
-            viewModel.$canResume.sink { [unowned self] canResume in
+            viewModel.$canResume.uiSink { [weak self] canResume in
                 if #unavailable(iOS 26) {
-                    playButton.isEnabled = canResume
+                    self?.playButton.isEnabled = canResume
                 }
             }
 
-            viewModel.$canPause.sink { [unowned self] canPause in
+            viewModel.$canPause.uiSink { [weak self] canPause in
                 if #unavailable(iOS 26) {
-                    pauseButton.isEnabled = canPause
+                    self?.pauseButton.isEnabled = canPause
                 }
             }
 
             Publishers.CombineLatest(viewModel.$canResume, viewModel.$canPause)
                 .debounce(for: .milliseconds(1), scheduler: UIScheduler.shared)
-                .sink { [unowned self] _, _ in
-                    reloadToolbar()
+                .sink { [weak self] _, _ in
+                    self?.reloadToolbar()
                 }
         }
 

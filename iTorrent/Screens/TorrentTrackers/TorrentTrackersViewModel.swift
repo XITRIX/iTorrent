@@ -27,8 +27,8 @@ class TorrentTrackersViewModel: BaseViewModelWith<TorrentHandle> {
     override func prepare(with model: TorrentHandle) {
         torrentHandle = model
         disposeBag.bind {
-            torrentHandle.updatePublisher.sink { [unowned self] _ in
-                reload()
+            torrentHandle.updatePublisher.sink { [weak self] _ in
+                self?.reload()
             }
         }
         reload()

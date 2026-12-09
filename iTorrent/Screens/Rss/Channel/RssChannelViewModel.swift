@@ -20,13 +20,13 @@ class RssChannelViewModel: BaseCollectionViewModelWith<RssModel> {
     override func prepare(with model: RssModel) {
         self.model = model
         disposeBag.bind {
-            model.displayTitle.sink { [unowned self] text in
-                title = text
+            model.displayTitle.sink { [weak self] text in
+                self?.title = text
             }
             Publishers.combineLatest(model.$items, $searchQuery) { models, searchQuery in
                 Self.filter(models: models, by: searchQuery)
-            }.sink { [unowned self] models in
-                reload(with: models)
+            }.sink { [weak self] models in
+                self?.reload(with: models)
             }
         }
 
@@ -93,7 +93,8 @@ private extension RssChannelViewModel {
                     vm = RssChannelItemCellViewModel()
                 }
 
-                vm.prepare(with: .init(rssModel: model, selectAction: { [unowned self] in
+                vm.prepare(with: .init(rssModel: model, selectAction: { [weak self] in
+                    guard let self else { return }
                     setSeen(true, for: model)
                     navigate(to: RssDetailsViewModel.self, with: model, by: .detail(asRoot: true))
                 }))

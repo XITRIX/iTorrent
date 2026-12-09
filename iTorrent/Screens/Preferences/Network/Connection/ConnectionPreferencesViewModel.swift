@@ -79,8 +79,8 @@ private extension ConnectionPreferencesViewModel {
 
     func binding() {
         disposeBag.bind {
-            preferences.$useDefaultPort.sink { [unowned self] _ in
-                reload()
+            preferences.$useDefaultPort.sink { [weak self] _ in
+                self?.reload()
             }
         }
     }

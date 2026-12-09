@@ -35,20 +35,21 @@ class BaseCollectionViewController<VM: BaseCollectionViewModel>: BaseViewControl
         }, for: .valueChanged)
 
         disposeBag.bind {
-            viewModel.$sections.sink { [unowned self] sections in
-                collectionView.sections.send(sections)
+            viewModel.$sections.uiSink { [weak collectionView] sections in
+                collectionView?.sections.send(sections)
             }
 
             collectionView.$selectedIndexPaths.sink { [unowned self] indexPaths in
                 viewModel.selectedIndexPaths = indexPaths
             }
 
-            viewModel.$trailingSwipeActionsConfigurationProvider.sink { [unowned self] provider in
-                collectionView.diffDataSource.trailingSwipeActionsConfigurationProvider = provider
+            viewModel.$trailingSwipeActionsConfigurationProvider.uiSink { [weak collectionView] provider in
+                collectionView?.diffDataSource.trailingSwipeActionsConfigurationProvider = provider
             }
 
 
-            viewModel.$refreshTask.sink { [unowned self] refreshTask in
+            viewModel.$refreshTask.uiSink { [weak self] refreshTask in
+                guard let self else { return }
                 self.refreshTask = refreshTask
 
                 guard refreshTask != nil else {
@@ -59,8 +60,8 @@ class BaseCollectionViewController<VM: BaseCollectionViewModel>: BaseViewControl
                 collectionView.refreshControl = refresh
             }
 
-            viewModel.dismissSelection.sink { [unowned self] _ in
-                collectionView.diffDataSource.deselectItems()
+            viewModel.dismissSelection.uiSink { [weak collectionView] _ in
+                collectionView?.diffDataSource.deselectItems()
             }
         }
 

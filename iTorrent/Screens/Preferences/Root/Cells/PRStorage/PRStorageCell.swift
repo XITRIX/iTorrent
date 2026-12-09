@@ -20,7 +20,8 @@ class PRStorageCell<VM: PRStorageViewModel>: MvvmCollectionViewListCell<VM> {
         Task { await MemorySpaceManager.shared.update() }
         
         disposeBag.bind {
-            MemorySpaceManager.shared.$storageCategories.sink { [unowned self] categories in
+            MemorySpaceManager.shared.$storageCategories.uiSink { [weak self] categories in
+                guard let self else { return }
                 let storage = categories.map { ($0.category.color, $0.percentage) }
                 progressBarView.setProgress(storage)
                 let res = categories.map { ($0.category.title, $0.category.color) }

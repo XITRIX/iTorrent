@@ -67,7 +67,8 @@ class TorrentAddViewController<VM: TorrentAddViewModel>: BaseViewController<VM> 
             downloadButton.tapPublisher.sink { [unowned self] _ in
                 viewModel.download()
             }
-            viewModel.diskTextPublisher.sink { [unowned self] text in
+            viewModel.diskTextPublisher.uiSink { [weak self] text in
+                guard let self else { return }
                 diskLabel.text = text
                 diskLabel.sizeToFit()
             }

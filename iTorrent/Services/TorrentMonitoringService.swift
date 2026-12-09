@@ -15,7 +15,8 @@ class TorrentMonitoringService {
 
     init() {
         disposeBag.bind {
-            torrentService.updateNotifier.sink { [unowned self] updateModel in
+            torrentService.updateNotifier.sink { [weak self] updateModel in
+                guard let self else { return }
                 checkDoneNotification(with: updateModel)
                 checkStorageAvailability(with: updateModel)
             }

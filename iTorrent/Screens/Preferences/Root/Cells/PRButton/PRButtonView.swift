@@ -40,8 +40,8 @@ struct PRButtonView: MvvmSwiftUICellProtocol {
         }
 
         bind(in: cell.disposeBag) {
-            itemIdentifier.$accessories.sink { accessories in
-                cell.accessories = accessories
+            itemIdentifier.$accessories.uiSink { [weak cell] accessories in
+                cell?.accessories = accessories
             }
         }
     }

@@ -125,19 +125,22 @@ private extension PatreonPreferencesViewController {
 
     func binding() {
         disposeBag.bind {
-            viewModel.supportersPublisher.uiSink { [unowned self] supporters in
+            viewModel.supportersPublisher.uiSink { [weak self] supporters in
+                guard let self else { return }
                 supportersDataSource.supporters = supporters
                 supportersSection.isHidden = supporters.isEmpty
                 supportersCollection.reloadData()
                 supportersCollection.collectionViewLayout.invalidateLayout()
             }
 
-            NotificationCenter.default.publisher(for: UIContentSizeCategory.didChangeNotification).uiSink { [unowned self] _ in
+            NotificationCenter.default.publisher(for: UIContentSizeCategory.didChangeNotification).uiSink { [weak self] _ in
+                guard let self else { return }
                 supportersCollection.reloadData()
                 supportersCollection.collectionViewLayout.invalidateLayout()
             }
 
-            viewModel.linkButtonTitle.uiSink { [unowned self] title in
+            viewModel.linkButtonTitle.uiSink { [weak self] title in
+                guard let self else { return }
 //                linkPatreonButton.setTitle(title, for: .normal)
 #if !os(visionOS)
                 if #available(iOS 26, *) {
@@ -151,19 +154,20 @@ private extension PatreonPreferencesViewController {
             Publishers.combineLatest(
                 viewModel.isPatronPublisher,
                 viewModel.isFullVersionPublisher)
-            { $0 || $1 }.uiSink { isShown in
-                UIView.animate(withDuration: 0.3) { [self] in
-                    patronBox.isHidden = !isShown
+            { $0 || $1 }.uiSink { [weak self] isShown in
+                UIView.animate(withDuration: 0.3) {
+                    self?.patronBox.isHidden = !isShown
                 }
             }
 
-            viewModel.isPatronPublisher.uiSink { [unowned self] isPatron in
-                UIView.animate(withDuration: 0.3) { [self] in
-                    becomePatronButton.isHidden = isPatron
+            viewModel.isPatronPublisher.uiSink { [weak self] isPatron in
+                UIView.animate(withDuration: 0.3) {
+                    self?.becomePatronButton.isHidden = isPatron
                 }
             }
 
-            viewModel.accountState.uiSink { [unowned self] state in
+            viewModel.accountState.uiSink { [weak self] state in
+                guard let self else { return }
                 if state == .loading {
                     linkPatreonLoading.startAnimating()
                 } else {
@@ -171,8 +175,8 @@ private extension PatreonPreferencesViewController {
                 }
             }
 
-            viewModel.versionTextPublisher.uiSink { [unowned self] title in
-                patronTitle.text = title
+            viewModel.versionTextPublisher.uiSink { [weak self] title in
+                self?.patronTitle.text = title
             }
         }
     }

@@ -10,9 +10,9 @@ import MvvmFoundation
 
 extension SceneDelegate {
     func registerAVPlayer(in container: Container) {
-        container.registerSingleton(factory: { [unowned self] in
+        container.registerSingleton(factory: { [weak self] in
             let vc = AVPlayerViewController()
-            vc.delegate = avPlayerDeledates
+            vc.delegate = self?.avPlayerDeledates
             return vc
         })
     }
@@ -21,7 +21,7 @@ extension SceneDelegate {
 extension SceneDelegate {
     class AVPlayerDelegates: DelegateObject<SceneDelegate>, AVPlayerViewControllerDelegate {
         func playerViewControllerRestoreUserInterfaceForFullScreenExit(_ playerViewController: AVPlayerViewController) async -> Bool {
-            guard let vc = await parent.window?.rootViewController?.topPresented
+            guard let vc = await parent?.window?.rootViewController?.topPresented
             else { return false }
 
             await vc.present(playerViewController, animated: true)
@@ -29,7 +29,7 @@ extension SceneDelegate {
         }
 
         func playerViewControllerRestoreUserInterfaceForPictureInPictureStop(_ playerViewController: AVPlayerViewController) async -> Bool {
-            guard let vc = await parent.window?.rootViewController?.topPresented
+            guard let vc = await parent?.window?.rootViewController?.topPresented
             else { return false }
 
             await vc.present(playerViewController, animated: true)

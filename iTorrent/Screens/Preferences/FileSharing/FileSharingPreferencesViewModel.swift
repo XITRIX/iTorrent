@@ -52,15 +52,17 @@ private extension FileSharingPreferencesViewModel {
         disposeBag.bind {
             commonBinding
                 .receive(on: DispatchQueue.main)
-                .sink(receiveValue: { [unowned self] _ in reload() })
+                .sink { [weak self] _ in self?.reload() }
 
-            preferences.$webServerLogin.sink { [unowned self] login in
+            preferences.$webServerLogin.sink { [weak self] login in
+                guard let self else { return }
                 loginVM.value = !login.isEmpty ? login : %"common.optional"
                 loginVM.tinted = !login.isEmpty
             }
 
             preferences.$webServerPassword.map { String($0).map { _ in "•" }.joined() }
-                .sink { [unowned self] password in
+                .sink { [weak self] password in
+                    guard let self else { return }
                     passwordVM.value = !password.isEmpty ? password : %"common.optional"
                     passwordVM.tinted = !password.isEmpty
                 }

@@ -39,8 +39,8 @@ class NetworkMonitoringService {
             updateAvailableInterfaces()
         }
 #endif
-        preferences.$isCellularEnabled.receive(on: DispatchQueue.main).sink { [unowned self] _ in
-            updateAvailableInterfaces()
+        preferences.$isCellularEnabled.receive(on: DispatchQueue.main).sink { [weak self] _ in
+            self?.updateAvailableInterfaces()
         }.store(in: disposeBag)
 
         let queue = DispatchQueue(label: "monitor queue", qos: .userInitiated)

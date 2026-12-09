@@ -30,14 +30,14 @@ class RssFeedCellViewModel: BaseViewModelWith<RssFeedCellViewModel.Config>, Mvvm
     override func prepare(with model: Config) {
         self.model = model.rssModel
         disposeBag.bind {
-            model.rssModel.displayTitle.sink { [unowned self] text in
-                title = text
+            model.rssModel.displayTitle.sink { [weak self] text in
+                self?.title = text
             }
-            model.rssModel.displayDescription.sink { [unowned self] text in
-                description = text.trimmingCharacters(in: .whitespacesAndNewlines)
+            model.rssModel.displayDescription.sink { [weak self] text in
+                self?.description = text.trimmingCharacters(in: .whitespacesAndNewlines)
             }
-            model.rssModel.updatesCount.sink { [unowned self] num in
-                newCounter = num
+            model.rssModel.updatesCount.sink { [weak self] num in
+                self?.newCounter = num
             }
         }
 
