@@ -19,6 +19,8 @@ class TorrentTrackersViewModel: BaseViewModelWith<TorrentHandle> {
 
     @Injected var trackersListService: TrackersListService
 
+    var canImportTrackerList: Bool { torrentHandle.canImportTrackerList }
+
     var isRemoveAvailable: AnyPublisher<Bool, Never> {
         $selectedIndexPaths.map { !$0.isEmpty }
             .eraseToAnyPublisher()
@@ -55,16 +57,8 @@ extension TorrentTrackersViewModel {
         #endif
     }
 
-    func addTrackers(from list: TrackersListService.ListState) {
-        list.trackers.forEach { urlString in
-            guard let url = URL(string: urlString) else { return }
-            torrentHandle.addTracker(url.absoluteString)
-        }
-        reload()
-    }
-
-    func addAllTrackersFromSourcesList() {
-        trackersListService.addAllTrackers(to: torrentHandle)
+    func importTrackers(from source: TrackersListService.ListState? = nil) {
+        trackersListService.importTrackers(to: torrentHandle, from: source)
         reload()
     }
 

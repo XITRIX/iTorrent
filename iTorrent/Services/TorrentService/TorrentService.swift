@@ -102,17 +102,22 @@ extension TorrentService {
         handles.forEach { $0.reload() }
         return true
     }
+
+    fileprivate func autoAddTrackers(to torrent: TorrentHandle) {
+        if preferences.isTrackersAutoaddingEnabled {
+            trackersListService.importTrackers(to: torrent)
+        }
+    }
 }
 
 // MARK: - SessionDelegate
 extension TorrentService: SessionDelegate {
     func torrentManager(_ manager: Session, didAddTorrent torrent: TorrentHandle) {
-        torrent.prepareToAdd(into: self)
-        torrents[torrent.snapshot.infoHashes] = torrent
+        let snapshot = torrent.prepareToAdd(into: self)
+        torrents[snapshot.infoHashes] = torrent
 
-        // Add trackers from torrent list service if needed
-        if preferences.isTrackersAutoaddingEnabled, !torrent.isPrivate {
-            trackersListService.addAllTrackers(to: torrent)
+        if snapshot.hasMetadata {
+            autoAddTrackers(to: torrent)
         }
     }
 
@@ -145,7 +150,7 @@ private extension TorrentService {
         // Pause the core, so it will not deadlock app on making first snapshots
         session.pause()
         torrents = session.torrentsMap.mapValues { torrent in
-            torrent.prepareToAdd(into: self)
+            _ = torrent.prepareToAdd(into: self)
             return torrent
         }
         // After initialization is done we could resume core
@@ -184,8 +189,9 @@ private extension TorrentService {
 }
 
 private extension TorrentHandle {
-    func prepareToAdd(into torrentServide: TorrentService) {
+    func prepareToAdd(into torrentService: TorrentService) -> TorrentHandle.Snapshot {
         updateSnapshot()
+        let initialSnapshot = snapshot
         observableSnapshot.update()
 
         let snapshotQueue = DispatchQueue(label: "com.xitrix.iTorrent.snapshot-update", qos: .userInitiated)
@@ -193,8 +199,8 @@ private extension TorrentHandle {
             __unthrottledUpdatePublisher
                 .throttle(for: .seconds(0.1), scheduler: .main, latest: true)
                 .receive(on: snapshotQueue)
-                .sink { [weak self, weak torrentServide] in
-                    guard let self, let torrentServide else { return }
+                .sink { [weak self, weak torrentService] in
+                    guard let self, let torrentService else { return }
 
                     _ = metadata // trigger to generate
                     let oldSnapshot = snapshot
@@ -215,11 +221,15 @@ private extension TorrentHandle {
                         // In particular, URL/String values cannot be replaced while
                         // a details view is reading them on the main thread.
                         self.observableSnapshot.update(with: preparedSnapshot)
-                        torrentServide.updateNotifier.send(updateModel)
+                        if !oldSnapshot.hasMetadata, preparedSnapshot.hasMetadata {
+                            torrentService.autoAddTrackers(to: self)
+                        }
+                        torrentService.updateNotifier.send(updateModel)
                         self.__updatePublisher.send(updateModel)
                     }
                 }
         }
+        return initialSnapshot
     }
 }
 

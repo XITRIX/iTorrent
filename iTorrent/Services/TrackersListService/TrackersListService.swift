@@ -65,13 +65,10 @@ extension TrackersListService {
         trackerSources.value[listState.source] = listState
     }
 
-    func addAllTrackers(to torrent: TorrentHandle) {
-        trackerSources.value.values.forEach { state in
-            state.trackers.forEach { urlString in
-                guard let url = URL(string: urlString) else { return }
-                torrent.addTracker(url.absoluteString)
-            }
-        }
+    func importTrackers(to torrent: TorrentHandle, from source: ListState? = nil) {
+        let trackers = source?.trackers ?? trackerSources.value.values.flatMap(\.trackers)
+        let urls = trackers.compactMap { URL(string: $0)?.absoluteString }
+        if !urls.isEmpty { torrent.importTrackerList(urls) }
     }
 }
 

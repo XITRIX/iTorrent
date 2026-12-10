@@ -55,24 +55,27 @@ class TorrentTrackersViewController<VM: TorrentTrackersViewModel>: BaseViewContr
 
 //        collectionView.delegate = delegates
 
-        let importActions: [UIAction] = viewModel.trackersListService.trackerSources.value.values.map { source in
-            .init(title: source.title) { [weak self] _ in
-                guard let self else { return }
-                viewModel.addTrackers(from: source)
-            }
-        }
-
         addButton.menu = .init(title: %"trackers.add", children: [
             UIAction(title: %"trackers.add.manually") { [weak self] _ in
                 guard let self else { return }
                 viewModel.addTrackers()
             },
-            UIMenu(title: %"trackers.add.fromSource", children: importActions + [
-                UIAction(title: %"trackers.add.fromSource.all", image: .init(systemName: "list.bullet")) { [weak self] _ in
-                    guard let self else { return }
-                    viewModel.addAllTrackersFromSourcesList()
+            UIDeferredMenuElement.uncached { [weak self] completion in
+                guard let viewModel = self?.viewModel, viewModel.canImportTrackerList else {
+                    completion([])
+                    return
                 }
-            ])
+
+                let importActions = viewModel.trackersListService.trackerSources.value.values.map { source in
+                    UIAction(title: source.title) { [weak viewModel] _ in
+                        viewModel?.importTrackers(from: source)
+                    }
+                }
+                let importAllAction = UIAction(title: %"trackers.add.fromSource.all", image: .init(systemName: "list.bullet")) { [weak viewModel] _ in
+                    viewModel?.importTrackers()
+                }
+                completion([UIMenu(title: %"trackers.add.fromSource", children: importActions + [importAllAction])])
+            }
         ])
         removeButton.primaryAction = .init(title: %"trackers.remove", image: .init(systemName: "trash"), handler: { [weak self] _ in
             guard let self else { return }
