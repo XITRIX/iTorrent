@@ -269,7 +269,7 @@ private extension TorrentDetailsViewModel {
 
         let formatter: DateFormatter = {
             let formatter = DateFormatter()
-            formatter.dateFormat = "dd/MM/YYYY"
+            formatter.dateFormat = "dd/MM/yyyy"
             return formatter
         }()
 
