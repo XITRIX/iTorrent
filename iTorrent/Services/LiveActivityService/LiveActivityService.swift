@@ -135,7 +135,7 @@ private extension LiveActivityService {
             else { return }
 
             for activity in Activity<ProgressWidgetAttributes>.activities {
-                if activity.attributes.hash == updateModel.oldSnapshot.infoHashes.best.hex {
+                if updateModel.oldSnapshot.infoHashes.matches(hex: activity.attributes.hash) {
                     if let snapshot = updateModel.handle?.snapshot,
                         snapshot.friendlyState.shouldShowLiveActivity
                     {
