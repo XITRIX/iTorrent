@@ -36,6 +36,12 @@
             "value" : "%1$@ di %2$@ (%3$@)"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ / %2$@ (%3$@)"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94,6 +100,12 @@
             "value" : "%1$lld / %2$lld oggetti"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld / %2$lld 項目"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -150,6 +162,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aggiungi torrent"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トレントを追加"
           }
         },
         "pl" : {
@@ -211,6 +229,12 @@
             "value" : "Tutte le modifiche andranno perse"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "変更内容はすべて失われます"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -268,6 +292,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sei sicuro di voler annullare?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "破棄してもよろしいですか？"
           }
         },
         "pl" : {
@@ -328,6 +358,12 @@
             "value" : "Torrent con hash: “%@” già presente nella coda download"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ハッシュが「%@」のトレントはすでにダウンロードキューにあります"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -384,6 +420,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Questo torrent esiste già"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このトレントはすでに存在します"
           }
         },
         "pl" : {
@@ -444,6 +486,12 @@
             "value" : "Gestisci…"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "管理..."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -502,6 +550,12 @@
             "value" : "Seleziona l’archivio"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストレージを選択"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -555,6 +609,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlay"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AirPlay"
@@ -618,6 +678,12 @@
             "value" : "Audio"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オーディオ"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -674,6 +740,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Chiudi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "閉じる"
           }
         },
         "pl" : {
@@ -734,6 +806,12 @@
             "value" : "Aggiungi"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -790,6 +868,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tutti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて"
           }
         },
         "pl" : {
@@ -850,6 +934,12 @@
             "value" : "Annulla"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -906,6 +996,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Chiudi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "閉じる"
           }
         },
         "pl" : {
@@ -966,6 +1062,12 @@
             "value" : "Continua"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "続ける"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1022,6 +1124,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cancella"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除"
           }
         },
         "pl" : {
@@ -1083,6 +1191,12 @@
             "value" : "Annulla"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "破棄"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1139,6 +1253,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Attiva"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有効にする"
           }
         },
         "pl" : {
@@ -1199,6 +1319,12 @@
             "value" : "Errore"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エラー"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1255,6 +1381,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nome utente"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ユーザー名"
           }
         },
         "pl" : {
@@ -1315,6 +1447,12 @@
             "value" : "No"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "いいえ"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1371,6 +1509,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ok"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
           }
         },
         "pl" : {
@@ -1431,6 +1575,12 @@
             "value" : "Apri"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開く"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1487,6 +1637,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Opzionale"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "任意"
           }
         },
         "pl" : {
@@ -1547,6 +1703,12 @@
             "value" : "Password"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パスワード"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1603,6 +1765,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Porta"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ポート"
           }
         },
         "pl" : {
@@ -1663,6 +1831,12 @@
             "value" : "Rimuovi"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1719,6 +1893,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Reimposta"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リセット"
           }
         },
         "pl" : {
@@ -1779,6 +1959,12 @@
             "value" : "Cerca"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1835,6 +2021,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Condividi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共有"
           }
         },
         "pl" : {
@@ -1895,6 +2087,12 @@
             "value" : "Sì"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はい"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1951,6 +2149,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Elimina mantenendo i file"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除（ファイルは保持）"
           }
         },
         "pl" : {
@@ -2011,6 +2215,12 @@
             "value" : "Elimina anche i file"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除（ファイルも削除）"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2067,6 +2277,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Azioni"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "操作"
           }
         },
         "pl" : {
@@ -2127,6 +2343,12 @@
             "value" : "File"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイル"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2183,6 +2405,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tracker"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカー"
           }
         },
         "pl" : {
@@ -2243,6 +2471,12 @@
             "value" : "Commento copiato negli appunti"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コメントをクリップボードにコピーしました"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2299,6 +2533,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Autore copiato negli appunti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "作成者をクリップボードにコピーしました"
           }
         },
         "pl" : {
@@ -2359,6 +2599,12 @@
             "value" : "Hash copiato negli appunti"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ハッシュをクリップボードにコピーしました"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2415,6 +2661,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hash v2 copiato negli appunti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ハッシュ v2をクリップボードにコピーしました"
           }
         },
         "pl" : {
@@ -2475,6 +2727,12 @@
             "value" : "Scaricamento"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード中"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2531,6 +2789,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Priorità"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "優先度"
           }
         },
         "pl" : {
@@ -2591,6 +2855,12 @@
             "value" : "Primo e ultimo"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先頭と末尾"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2647,6 +2917,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Progresso"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "進捗"
           }
         },
         "pl" : {
@@ -2707,6 +2983,12 @@
             "value" : "Download sequenziale"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "順次ダウンロード"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2763,6 +3045,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Lettore multimediale"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メディアプレーヤー"
           }
         },
         "pl" : {
@@ -2823,6 +3111,12 @@
             "value" : "Apri in VLC Player"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VLCプレーヤーで開く"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2879,6 +3173,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Modalità anteprima"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレビューモード"
           }
         },
         "pl" : {
@@ -2939,6 +3239,12 @@
             "value" : "Anteprima rapida"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quick Lookプレビュー"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2995,6 +3301,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "VLC Player"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VLCプレーヤー"
           }
         },
         "pl" : {
@@ -3055,6 +3367,12 @@
             "value" : "Informazione Primaria"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本情報"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3111,6 +3429,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aggiunto"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加日時"
           }
         },
         "pl" : {
@@ -3171,6 +3495,12 @@
             "value" : "Commento"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コメント"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3227,6 +3557,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Creato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "作成日時"
           }
         },
         "pl" : {
@@ -3287,6 +3623,12 @@
             "value" : "Autore"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "作成者"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3343,6 +3685,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hash"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ハッシュ"
           }
         },
         "pl" : {
@@ -3403,6 +3751,12 @@
             "value" : "Hash v2"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ハッシュ v2"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3459,6 +3813,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Privato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プライベート"
           }
         },
         "pl" : {
@@ -3519,6 +3879,12 @@
             "value" : "Archivio"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストレージ"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3575,6 +3941,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Corrente"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在"
           }
         },
         "pl" : {
@@ -3635,6 +4007,12 @@
             "value" : "Pausa"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一時停止"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3691,6 +4069,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Archivio non trovato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストレージが見つかりません"
           }
         },
         "pl" : {
@@ -3751,6 +4135,12 @@
             "value" : "iTorrent proverà a cercare l’archivio mancante"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iTorrentは見つからないストレージを検索します"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3807,6 +4197,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aggiorna archivio"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストレージを再読み込み"
           }
         },
         "pl" : {
@@ -3867,6 +4263,12 @@
             "value" : "Verifica di nuovo i file"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再ハッシュ"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3923,6 +4325,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Verifica di nuovo i file"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再ハッシュ"
           }
         },
         "pl" : {
@@ -3983,6 +4391,12 @@
             "value" : "Quest’azione controllerà nuovamente lo stato di tutti i file scaricati"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この操作はダウンロード済みのすべてのファイルの状態を再確認します"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4039,6 +4453,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Verifica dei file del torrent"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トレントの再ハッシュ"
           }
         },
         "pl" : {
@@ -4099,6 +4519,12 @@
             "value" : "Link Magnet"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マグネットリンク"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4155,6 +4581,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "URL magnet copiato negli appunti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マグネットURLをクリップボードにコピーしました"
           }
         },
         "pl" : {
@@ -4215,6 +4647,12 @@
             "value" : "File torrent"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トレントファイル"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4271,6 +4709,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Velocità"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "速度"
           }
         },
         "pl" : {
@@ -4331,6 +4775,12 @@
             "value" : "Scaricamento"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4387,6 +4837,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tempo rimanente"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "残り時間"
           }
         },
         "pl" : {
@@ -4447,6 +4903,12 @@
             "value" : "Caricamento"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップロード"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4503,6 +4965,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Avvio"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開始"
           }
         },
         "pl" : {
@@ -4563,6 +5031,12 @@
             "value" : "Stato"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "状態"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4619,6 +5093,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Trasferimento"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "転送"
           }
         },
         "pl" : {
@@ -4679,6 +5159,12 @@
             "value" : "Completato"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完了"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4735,6 +5221,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Scaricato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード済み"
           }
         },
         "pl" : {
@@ -4795,6 +5287,12 @@
             "value" : "Leechers"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リーチャー"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4851,6 +5349,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Progresso Selezionato/Totale"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "進捗（選択/全体）"
           }
         },
         "pl" : {
@@ -4911,6 +5415,12 @@
             "value" : "Seeders"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シーダー"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4967,6 +5477,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Selezionato/Totale"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択/全体"
           }
         },
         "pl" : {
@@ -5027,6 +5543,12 @@
             "value" : "Caricato"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップロード済み"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5083,6 +5605,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cartella: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォルダ：%@"
           }
         },
         "pl" : {
@@ -5143,6 +5671,12 @@
             "value" : "Riproduzione tramite AirPlay"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlayで表示中"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5199,6 +5733,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Disattiva"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無効"
           }
         },
         "pl" : {
@@ -5259,6 +5799,12 @@
             "value" : "Autorizza"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "許可"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5315,6 +5861,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Richiedi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "必須"
           }
         },
         "pl" : {
@@ -5375,6 +5927,12 @@
             "value" : "Esci"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "終了"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5431,6 +5989,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "È necessario aggiornare l'app"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリを更新する必要があります"
           }
         },
         "pl" : {
@@ -5491,6 +6055,12 @@
             "value" : "La build è scaduta"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビルドの有効期限が切れています"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5547,6 +6117,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aggiorna"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更新"
           }
         },
         "pl" : {
@@ -5607,6 +6183,12 @@
             "value" : "Apri"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開く"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5663,6 +6245,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Condividi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共有"
           }
         },
         "pl" : {
@@ -5723,6 +6311,12 @@
             "value" : "Mostra in Files"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「ファイル」で表示"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5779,6 +6373,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "File"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイル"
           }
         },
         "pl" : {
@@ -5839,6 +6439,12 @@
             "value" : "Per i dispositivi compatibili con AirPlay, usa Duplica schermo di sistema"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlay対応デバイスには、システムの「画面ミラーリング」を使用してください"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5895,6 +6501,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Generale"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一般"
           }
         },
         "pl" : {
@@ -5955,6 +6567,12 @@
             "value" : "Conosco i rischi"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リスクを理解しています"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6011,6 +6629,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Permetti la connessione su rete mobile"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モバイルデータ通信を許可"
           }
         },
         "pl" : {
@@ -6071,6 +6695,12 @@
             "value" : "Permetti l’uso su rete mobile"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モバイルデータ通信を許可"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6127,6 +6757,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Non permettere l’uso su rete mobile"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モバイルデータ通信を許可しない"
           }
         },
         "pl" : {
@@ -6187,6 +6823,12 @@
             "value" : "Di default, iTorrent preferisce non permettere l’uso su rete mobile, perché molti piani non supportano download illimitato e / o traffico di upload.\n\nPuoi sempre cambiare l’impostazione nelle preferenze dell’applicazione."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iTorrentは、ほとんどのモバイルプランがダウンロードやアップロードの通信量を無制限にサポートしていないため、デフォルトではモバイルデータ通信を許可しません。\n\nこの設定はアプリの設定でいつでも変更できます。"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6243,6 +6885,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Permetti l’uso su rete mobile"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モバイルデータ通信を許可"
           }
         },
         "pl" : {
@@ -6303,6 +6951,12 @@
             "value" : "Hash del torrent da mettere in pausa"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一時停止するトレントのハッシュ"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6359,6 +7013,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hash del torrent"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トレントのハッシュ"
           }
         },
         "pl" : {
@@ -6419,6 +7079,12 @@
             "value" : "Ferma Torrent"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トレントを一時停止"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6472,6 +7138,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iTorrent"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "iTorrent"
@@ -6535,6 +7207,12 @@
             "value" : "File"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイル"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6591,6 +7269,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Magnet"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マグネット"
           }
         },
         "pl" : {
@@ -6651,6 +7335,12 @@
             "value" : "Link magnet non valido"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マグネットリンクが無効です"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6709,6 +7399,12 @@
             "value" : "Per favore inserisci il link magnet qui sotto"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下にマグネットリンクを入力してください"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6762,6 +7458,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "magnet:"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "magnet:"
@@ -6825,6 +7527,12 @@
             "value" : "Aggiungi da magnet"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マグネットから追加"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6883,6 +7591,12 @@
             "value" : "Aggiungi da"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加元"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6936,6 +7650,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "URL"
@@ -6999,6 +7719,12 @@
             "value" : "Link torrent non valido "
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トレントリンクが無効です"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7055,6 +7781,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Questo tracker richiede l'accesso nel browser. Apri il link nel browser, scarica il file .torrent e condividilo con iTorrent."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このトラッカーはサインインしたブラウザセッションが必要です。ブラウザでリンクを開き、.torrentファイルをダウンロードしてから、iTorrentで共有してください。"
           }
         },
         "pl" : {
@@ -7115,6 +7847,12 @@
             "value" : "La richiesta del torrent non è riuscita con stato HTTP %ld. Prova ad aprire il link nel browser."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トレントのリクエストがHTTPステータス %ld で失敗しました。ブラウザでリンクを開いてみてください。"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7171,6 +7909,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Il server non ha restituito un file .torrent valido. Potrebbe essere necessario accedere dal browser."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーが有効な.torrentファイルを返しませんでした。ブラウザでサインインする必要があるかもしれません。"
           }
         },
         "pl" : {
@@ -7231,6 +7975,12 @@
             "value" : "Per favore inserisci il link del torrent qui sotto"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下にトレントリンクを入力してください"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7289,6 +8039,12 @@
             "value" : "Apri nel browser"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブラウザで開く"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7342,6 +8098,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "https://"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "https://"
@@ -7405,6 +8167,12 @@
             "value" : "Aggiungi da URL"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URLで追加"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7461,6 +8229,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prova a disattivare il filtro o a selezionarne un altro"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このフィルターを無効にするか、別のフィルターを選択してみてください"
           }
         },
         "pl" : {
@@ -7521,6 +8295,12 @@
             "value" : "Nessun torrent trovato con il filtro “%1$@”"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フィルター「%1$@」に一致するトレントはありません"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7579,6 +8359,12 @@
             "value" : "Per aggiungere un nuovi torrent, puoi premere l’cona ‘+’ nell’angolo in basso a sinistra oppure aprendo  il file torrent direttamente dall’app File o dal Browser web"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいトレントを追加するには、左下の「+」アイコンを押すか、「ファイル」アプリやWebブラウザからトレントファイルを直接開いてください"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7635,6 +8421,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Benvenuto su iTorrent"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iTorrentへようこそ"
           }
         },
         "pl" : {
@@ -7696,6 +8488,12 @@
             "value" : "Torrent"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トレント"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7752,6 +8550,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Seleziona Tutto"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて選択"
           }
         },
         "pl" : {
@@ -7812,6 +8616,12 @@
             "value" : "Ordina"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "並べ替え"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7868,6 +8678,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Data di aggiunta"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加日"
           }
         },
         "pl" : {
@@ -7928,6 +8744,12 @@
             "value" : "Data di creazione "
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "作成日"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7984,6 +8806,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ordina per stato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "状態でグループ化"
           }
         },
         "pl" : {
@@ -8044,6 +8872,12 @@
             "value" : "Nome"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名前"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8102,6 +8936,12 @@
             "value" : "Dimensione"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイズ"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8158,6 +8998,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ordina "
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トレントの並べ替え："
           }
         },
         "pl" : {
@@ -8219,6 +9065,12 @@
             "value" : "Audio"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オーディオ"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8276,6 +9128,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Calcolo…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "計算中..."
           }
         },
         "pl" : {
@@ -8337,6 +9195,12 @@
             "value" : "Documenti"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "書類"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8394,6 +9258,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Libero"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空き"
           }
         },
         "pl" : {
@@ -8455,6 +9325,12 @@
             "value" : "Immagini"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8512,6 +9388,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Altro"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "その他"
           }
         },
         "pl" : {
@@ -8573,6 +9455,12 @@
             "value" : "Video"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビデオ"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8629,6 +9517,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nessun resultato per “%@”"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「%@」の結果はありません"
           }
         },
         "pl" : {
@@ -8689,6 +9583,12 @@
             "value" : "%@ scaricamento completato"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@のダウンロードが完了しました"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8745,6 +9645,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Scaricamento completato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード完了"
           }
         },
         "pl" : {
@@ -8805,6 +9711,12 @@
             "value" : "Aggiornamenti RSS"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RSSの更新"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8861,6 +9773,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fare click qui per aprire preferenze"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ここをタップして設定を開きます"
           }
         },
         "pl" : {
@@ -8921,6 +9839,12 @@
             "value" : "L’uso dei dati cellulare non è consentito"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モバイルデータ通信は許可されていません"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8977,6 +9901,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Connettiti con patreon"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Patreonと連携"
           }
         },
         "pl" : {
@@ -9037,6 +9967,12 @@
             "value" : "Diventa un patron"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パトロンになる"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9093,6 +10029,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Scollega"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "連携解除"
           }
         },
         "pl" : {
@@ -9153,6 +10095,12 @@
             "value" : "Scollega Account Patreon"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Patreonアカウントの連携を解除"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9209,6 +10157,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sei sicuro di voler scollegare il tuo account Patreon?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Patreonアカウントの連携を解除してもよろしいですか？"
           }
         },
         "pl" : {
@@ -9269,6 +10223,12 @@
             "value" : "Autore di iTorrent"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iTorrentの制作者"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9327,6 +10287,12 @@
             "value" : "Ciao a tutti,\n\nPuoi supportare lo sviluppo futuro di iTorrent facendo una donazione su Patreon. Come ricompensa riceverai l’accesso alla versione senza pubblicità dell’app iTorrent.\n\nGrazie a tutti per il vostro supporto!"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "みなさんへ\n\niTorrentの今後の開発は、Patreonでのご支援で支えることができます。ご支援いただいた方には、広告なし版のiTorrentアプリをお届けします。\n\nいつもご支援ありがとうございます！"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9380,6 +10346,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XITRIX (Daniil Vinogradov)"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "XITRIX (Daniil Vinogradov)"
@@ -9443,6 +10415,12 @@
             "value" : "Credenziali mancanti."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "認証情報がありません。"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9499,6 +10477,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nessun account Patreon collegato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Patreonアカウントが連携されていません。"
           }
         },
         "pl" : {
@@ -9559,6 +10543,12 @@
             "value" : "Token di accesso non valido."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクセストークンが無効です。"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9615,6 +10605,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Si è generato un errore sconosciuto."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不明なエラーが発生しました。"
           }
         },
         "pl" : {
@@ -9675,6 +10671,12 @@
             "value" : "Modalità senza pubblicità attivata, buon divertimento!"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "広告なし版が有効になりました。お楽しみください！"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9731,6 +10733,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hai la versione completa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フルバージョンを利用中です"
           }
         },
         "pl" : {
@@ -9791,6 +10799,12 @@
             "value" : "Sei un patron"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パトロンです"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9847,6 +10861,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Peer"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピア"
           }
         },
         "pl" : {
@@ -9907,6 +10927,12 @@
             "value" : "Picture in Picture"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピクチャ・イン・ピクチャ"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9965,6 +10991,12 @@
             "value" : "Riproduci su"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再生先"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10021,6 +11053,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Velocità di riproduzione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再生速度"
           }
         },
         "pl" : {
@@ -10082,6 +11120,12 @@
             "value" : "Connesso a %@"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@に接続しました"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10138,6 +11182,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Connessione a %@…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@に接続中…"
           }
         },
         "pl" : {
@@ -10198,6 +11248,12 @@
             "value" : "Impossibile avviare la ricerca dei renderer VLC"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VLCレンダラーの検出を開始できませんでした"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10256,6 +11312,12 @@
             "value" : "Nessun servizio di rilevamento renderer VLC disponibile"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用可能なVLCレンダラー検出サービスがありません"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10312,6 +11374,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Impossibile avviare la riproduzione sul renderer"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レンダラーでの再生を開始できませんでした"
           }
         },
         "pl" : {
@@ -10373,6 +11441,12 @@
             "value" : "Riproduzione su questo dispositivo"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このデバイスで再生中"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10429,6 +11503,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ritorno a questo dispositivo…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このデバイスに戻っています…"
           }
         },
         "pl" : {
@@ -10489,6 +11569,12 @@
             "value" : "Preferenze"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10545,6 +11631,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sostenitore da %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@間サポート"
           }
         },
         "pl" : {
@@ -10605,6 +11697,12 @@
             "value" : "Un ringraziamento speciale a:"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "特別な感謝を："
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10661,6 +11759,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aspetto"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外観"
           }
         },
         "pl" : {
@@ -10721,6 +11825,12 @@
             "value" : "Disposizione delle sezioni"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "セクションのグループ化順"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10777,6 +11887,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tema per l’applicazione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリのテーマ"
           }
         },
         "pl" : {
@@ -10837,6 +11953,12 @@
             "value" : "Seleziona un tema per l’app"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリのテーマを選択"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10893,6 +12015,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Scuro"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダーク"
           }
         },
         "pl" : {
@@ -10953,6 +12081,12 @@
             "value" : "Chiuro"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ライト"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11009,6 +12143,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sistema"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システム"
           }
         },
         "pl" : {
@@ -11069,6 +12209,12 @@
             "value" : "Scaricamento in background"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バックグラウンドダウンロード"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11125,6 +12271,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Abilita"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有効にする"
           }
         },
         "pl" : {
@@ -11185,6 +12337,12 @@
             "value" : "Mostra indicatore posizione"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "位置情報インジケータを表示"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11241,6 +12399,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Modalità in background"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バックグラウンドモード"
           }
         },
         "pl" : {
@@ -11301,6 +12465,12 @@
             "value" : "Scegli la modalità background"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バックグラウンドモードを選択"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11357,6 +12527,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Audio"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オーディオ"
           }
         },
         "pl" : {
@@ -11417,6 +12593,12 @@
             "value" : "Posizione"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "位置情報"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11475,6 +12657,12 @@
             "value" : "Dona per le ciambelle"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドーナツ代を寄付"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11528,6 +12716,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Patreon"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Patreon"
@@ -11591,6 +12785,12 @@
             "value" : "Rete"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ネットワーク"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11647,6 +12847,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Impostazioni di connessione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接続設定"
           }
         },
         "pl" : {
@@ -11707,6 +12913,12 @@
             "value" : "Cifratura"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暗号化"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11763,6 +12975,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Modalità"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モード"
           }
         },
         "pl" : {
@@ -11823,6 +13041,12 @@
             "value" : "Seleziona modalità di cifratura"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暗号化モードを選択"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11879,6 +13103,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Verifica i certificati HTTPS"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTTPS証明書を検証"
           }
         },
         "pl" : {
@@ -11939,6 +13169,12 @@
             "value" : "Usa la porta predefinita"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デフォルトのポートを使用"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11995,6 +13231,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tentativi di assegnazione della porta"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ポートバインドの再試行回数"
           }
         },
         "pl" : {
@@ -12055,6 +13297,12 @@
             "value" : "Porta personalizzata"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタムポート"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12111,6 +13359,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Protocolli di connesione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接続プロトコル"
           }
         },
         "pl" : {
@@ -12171,6 +13425,12 @@
             "value" : "Attiva DHT"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DHTを有効にする"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12227,6 +13487,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Attiva LSD"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LSDを有効にする"
           }
         },
         "pl" : {
@@ -12287,6 +13553,12 @@
             "value" : "Attiva NAT-PMP"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NAT-PMPを有効にする"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12343,6 +13615,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Attiva UPnP"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UPnPを有効にする"
           }
         },
         "pl" : {
@@ -12403,6 +13681,12 @@
             "value" : "Attiva µTP"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "µTPを有効にする"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12459,6 +13743,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Interfaccie"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インターフェース"
           }
         },
         "pl" : {
@@ -12519,6 +13809,12 @@
             "value" : "Connessioni parallele"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "並列接続"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12575,6 +13871,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dati mobili"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モバイルデータ"
           }
         },
         "pl" : {
@@ -12635,6 +13937,12 @@
             "value" : "La connessione parallela potrebbe aumentare la velocità di download, ma farà trapelare il tuo indirizzo IP in caso di utilizzo di VPN."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "並列接続はダウンロード速度を上げる場合がありますが、VPN使用時はIPアドレスが漏洩します。"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12691,6 +13999,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Proxy"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロキシ"
           }
         },
         "pl" : {
@@ -12751,6 +14065,12 @@
             "value" : "Autenticazione"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "認証"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12807,6 +14127,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Richiede autenticazione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "認証が必要"
           }
         },
         "pl" : {
@@ -12867,6 +14193,12 @@
             "value" : "Host"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ホスト"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12923,6 +14255,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nome di host"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ホスト名"
           }
         },
         "pl" : {
@@ -12983,6 +14321,12 @@
             "value" : "Tipo proxy"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロキシの種類"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13039,6 +14383,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Seleziona tipologia proxy "
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロキシの種類を選択"
           }
         },
         "pl" : {
@@ -13099,6 +14449,12 @@
             "value" : "Sorgenti trackers"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカーのソース"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13155,6 +14511,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Notifiche"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通知"
           }
         },
         "pl" : {
@@ -13215,6 +14577,12 @@
             "value" : "Al termine del download"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "読み込み完了時"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13271,6 +14639,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Limiti di accodamento torrent"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トレントのキュー上限"
           }
         },
         "pl" : {
@@ -13331,6 +14705,12 @@
             "value" : "Torrent Attivi"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクティブなトレント"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13387,6 +14767,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Scaricamento torrent"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード中のトレント"
           }
         },
         "pl" : {
@@ -13447,6 +14833,12 @@
             "value" : "Caricamento torrent"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップロード中のトレント"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13503,6 +14895,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Seeding"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シード"
           }
         },
         "pl" : {
@@ -13563,6 +14961,12 @@
             "value" : "Ferma a download completato"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード完了時に停止"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13619,6 +15023,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Condivisione file"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイル共有"
           }
         },
         "pl" : {
@@ -13679,6 +15089,12 @@
             "value" : "Permessi"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "認証"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13735,6 +15151,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Server WebDav"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebDAVサーバー"
           }
         },
         "pl" : {
@@ -13795,6 +15217,12 @@
             "value" : "Utilizza client WebDav per collegarti a iTorrent"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebDAVクライアントからiTorrentに接続します"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13851,6 +15279,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Server web"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Webサーバー"
           }
         },
         "pl" : {
@@ -13911,6 +15345,12 @@
             "value" : "Utilizza un browser web per la condivisione file"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "任意のWebブラウザでファイルを共有できます"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13967,6 +15407,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Limiti di velocità "
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "速度制限"
           }
         },
         "pl" : {
@@ -14027,6 +15473,12 @@
             "value" : "Limite velocità scaricamento"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大ダウンロード速度"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14083,6 +15535,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Velocità in KB/s"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "速度（KB/s）"
           }
         },
         "pl" : {
@@ -14143,6 +15601,12 @@
             "value" : "Illimitato"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無制限"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14199,6 +15663,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Velocità massima di upload"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大アップロード速度"
           }
         },
         "pl" : {
@@ -14259,6 +15729,12 @@
             "value" : "Archivio"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストレージ"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14315,6 +15791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aggiungi altro…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さらに追加..."
           }
         },
         "pl" : {
@@ -14375,6 +15857,12 @@
             "value" : "Il percorso selezionato non  una cartella"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択したパスはフォルダではありません"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14431,6 +15919,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Alloca spazio di archiviazione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストレージを事前確保"
           }
         },
         "pl" : {
@@ -14491,6 +15985,12 @@
             "value" : "Disponibile"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用可能"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14547,6 +16047,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Se rimuovi lo spazio di archiviazione, tutti i torrent ad esso correlati saranno irraggiungibili dall'app iTorrent"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストレージを削除すると、関連するすべてのトレントをiTorrentで開けなくなります"
           }
         },
         "pl" : {
@@ -14607,6 +16113,12 @@
             "value" : "Rimuovere lo spazio di archiviazione"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストレージを削除"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14663,6 +16175,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Spazi di archiviazione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストレージ"
           }
         },
         "pl" : {
@@ -14723,6 +16241,12 @@
             "value" : "Disponibile: %1$lld/%2$lld"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用可能：%1$lld/%2$lld"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14779,6 +16303,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ho capito, continua"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "理解しました、続ける"
           }
         },
         "pl" : {
@@ -14840,6 +16370,12 @@
             "value" : "In caso di utilizzo di unità esterne, dovresti espellerle solo dopo aver chiuso l'app iTorrent. Altrimenti iTorrent non può garantire la conservazione sicura dei file scaricati e potrebbe potenzialmente corrompere gli stati correnti dei torrent dall'unità espulsa."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外付けドライブを使用している場合は、iTorrentアプリを終了してから取り出してください。そうしないと、ダウンロードしたファイルが安全に保存されていることを保証できず、取り出したドライブ内のトレントの状態が破損する可能性があります。"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14896,6 +16432,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ATTENZIONE!"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "警告！"
           }
         },
         "pl" : {
@@ -14956,6 +16498,12 @@
             "value" : "Aggiungi lista trakers"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカーリストを追加"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15012,6 +16560,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Titolo"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タイトル"
           }
         },
         "pl" : {
@@ -15072,6 +16626,12 @@
             "value" : "URL al file sorgente trackers"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカーソースファイルのURL"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15128,6 +16688,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Attiva aggiunta automatica"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動追加を有効にする"
           }
         },
         "pl" : {
@@ -15188,6 +16754,12 @@
             "value" : "Aggiungi automaticamente tutti i tracker ai nuovi torrent pubblici. I torrent privati sono esclusi."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しく追加した公開トレントにすべてのトラッカーを自動で追加します。プライベートトレントは対象外です。"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15244,6 +16816,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aggiungi URL alla fonte dell'elenco dei tracker premendo «+»"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "«+»を押してトラッカーリストソースのURLを追加"
           }
         },
         "pl" : {
@@ -15304,6 +16882,12 @@
             "value" : "L'elenco delle fonti del tracker è vuoto"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカーソースのリストは空です"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15360,6 +16944,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Questa fonte trackers è stata già aggiunta"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このトラッカーソースはすでに追加されています"
           }
         },
         "pl" : {
@@ -15420,6 +17010,12 @@
             "value" : "Vuoi rimuovere questa sorgente trackers?"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このトラッカーソースを削除しますか？"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15476,6 +17072,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Rimuovi sorgente"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ソースを削除"
           }
         },
         "pl" : {
@@ -15536,6 +17138,12 @@
             "value" : "Rinomina sorgente"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ソースの名前を変更"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15592,6 +17200,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Versione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バージョン"
           }
         },
         "pl" : {
@@ -15652,6 +17266,12 @@
             "value" : "Pagina GitHub"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHubページ"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15708,6 +17328,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Informazioni principali"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本情報"
           }
         },
         "pl" : {
@@ -15768,6 +17394,12 @@
             "value" : "Cambia priorità"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "優先度を変更"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15824,6 +17456,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Predefinito"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デフォルト"
           }
         },
         "pl" : {
@@ -15884,6 +17522,12 @@
             "value" : "Non scaricare"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロードしない"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15940,6 +17584,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bassa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "低"
           }
         },
         "pl" : {
@@ -16000,6 +17650,12 @@
             "value" : "Alta"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最高"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16053,6 +17709,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTTP"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTTP"
@@ -16116,6 +17778,12 @@
             "value" : "I2P"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I2P"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16172,6 +17840,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Niente"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "なし"
           }
         },
         "pl" : {
@@ -16232,6 +17906,12 @@
             "value" : "SOCKS5"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SOCKS4"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16285,6 +17965,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SOCKS5"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "SOCKS5"
@@ -16348,6 +18034,12 @@
             "value" : "Già aggiunto"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加済み"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16404,6 +18096,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gestione Scaricamento"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マグネットを追加"
           }
         },
         "pl" : {
@@ -16464,6 +18162,12 @@
             "value" : "Scarica"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16520,6 +18224,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Esporta Tutto"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてエクスポート"
           }
         },
         "pl" : {
@@ -16580,6 +18290,12 @@
             "value" : "Esporta Selezione"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択項目をエクスポート"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16636,6 +18352,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Importa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インポート"
           }
         },
         "pl" : {
@@ -16696,6 +18418,12 @@
             "value" : "Leggi tutti"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて既読にする"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16752,6 +18480,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Apri in Safari"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Safariで開く"
           }
         },
         "pl" : {
@@ -16812,6 +18546,12 @@
             "value" : "Letto"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "既読"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16868,6 +18608,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Non Letto"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未読"
           }
         },
         "pl" : {
@@ -16928,6 +18674,12 @@
             "value" : "Sorgente RSS"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RSSフィード"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16984,6 +18736,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Puoi aggiungere canali RSS modificando questa pagina"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このページを編集してRSSチャンネルを追加できます"
           }
         },
         "pl" : {
@@ -17044,6 +18802,12 @@
             "value" : "Aggiungi Sorgente RSS"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RSSフィードを追加"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17100,6 +18864,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Descrizione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "説明"
           }
         },
         "pl" : {
@@ -17160,6 +18930,12 @@
             "value" : "Titolo"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タイトル"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17218,6 +18994,12 @@
             "value" : "Notifica quando si aggiorna"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更新時に通知"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17271,6 +19053,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "URL"
@@ -17334,6 +19122,12 @@
             "value" : "URL copiato"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URLをコピーしました"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17390,6 +19184,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sei sicuro di rimuovere i sorgenti RSS selezionati?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択したRSSフィードを削除しますか？"
           }
         },
         "pl" : {
@@ -17450,6 +19250,12 @@
             "value" : "Rimuovi i sorgenti RSS"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RSSフィードを削除"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17506,6 +19312,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aggiungi prima i canali RSS"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先にRSSチャンネルを追加してください"
           }
         },
         "pl" : {
@@ -17566,6 +19378,12 @@
             "value" : "Nessun canale RSS"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RSSチャンネルがありません"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17622,6 +19440,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cerca"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索"
           }
         },
         "pl" : {
@@ -17682,6 +19506,12 @@
             "value" : "Ricerca…"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索中…"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17738,6 +19568,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sottotitoli"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "字幕"
           }
         },
         "pl" : {
@@ -17798,6 +19634,12 @@
             "value" : "Questo dispositivo"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このデバイス"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17854,6 +19696,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "g"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "日"
           }
         },
         "pl" : {
@@ -17914,6 +19762,12 @@
             "value" : "o"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "時"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17970,6 +19824,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Eternità"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無限"
           }
         },
         "pl" : {
@@ -18030,6 +19890,12 @@
             "value" : "m"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18086,6 +19952,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "M"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "月"
           }
         },
         "pl" : {
@@ -18146,6 +20018,12 @@
             "value" : "s"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "秒"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18202,6 +20080,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "S"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "週"
           }
         },
         "pl" : {
@@ -18262,6 +20146,12 @@
             "value" : "a"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "年"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18318,6 +20208,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Si e cancella i dati"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はい（データも削除）"
           }
         },
         "pl" : {
@@ -18378,6 +20274,12 @@
             "value" : "Si ma mantini i dati"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はい（データを保持）"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18434,6 +20336,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Confermi di voler rimuovere?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除してもよろしいですか"
           }
         },
         "pl" : {
@@ -18494,6 +20402,12 @@
             "value" : "Controllando i files "
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルを確認中"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18550,6 +20464,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Completato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完了"
           }
         },
         "pl" : {
@@ -18610,6 +20530,12 @@
             "value" : "Scaricando"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード中"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18666,6 +20592,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Recupero dei metadati"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メタデータを取得中"
           }
         },
         "pl" : {
@@ -18726,6 +20658,12 @@
             "value" : "In pausa"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一時停止中"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18782,6 +20720,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ripresa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再開中"
           }
         },
         "pl" : {
@@ -18842,6 +20786,12 @@
             "value" : "Seeding"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シード中"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18898,6 +20848,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Errore spazio di archiviazione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストレージエラー"
           }
         },
         "pl" : {
@@ -18958,6 +20914,12 @@
             "value" : "Leecher:"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リーチャー："
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19014,6 +20976,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Messaggio: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メッセージ：%@"
           }
         },
         "pl" : {
@@ -19074,6 +21042,12 @@
             "value" : "N/A"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "該当なし"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19130,6 +21104,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Peer:"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピア："
           }
         },
         "pl" : {
@@ -19190,6 +21170,12 @@
             "value" : "Seeder:"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シーダー："
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19246,6 +21232,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stato:"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "状態："
           }
         },
         "pl" : {
@@ -19306,6 +21298,12 @@
             "value" : "Non contattato"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未連絡"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19362,6 +21360,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Non funzionante"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動作していません"
           }
         },
         "pl" : {
@@ -19422,6 +21426,12 @@
             "value" : "Errore tracker "
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカーエラー"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19478,6 +21488,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Non raggiungibile"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "到達不能"
           }
         },
         "pl" : {
@@ -19538,6 +21554,12 @@
             "value" : "In aggiornamento"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更新中"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19594,6 +21616,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Funzionante"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正常"
           }
         },
         "pl" : {
@@ -19654,6 +21682,12 @@
             "value" : "Tracker"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカー"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19710,6 +21744,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "L'URL del tracker è stato copiato negli appunti!"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカーのURLをクリップボードにコピーしました！"
           }
         },
         "pl" : {
@@ -19770,6 +21810,12 @@
             "value" : "Aggiungi tracker"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカーを追加"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19826,6 +21872,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dall'elenco delle fonti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ソースリストから"
           }
         },
         "pl" : {
@@ -19886,6 +21938,12 @@
             "value" : "Importa tutti"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてインポート"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19942,6 +22000,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Manualmente"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "手動"
           }
         },
         "pl" : {
@@ -20002,6 +22066,12 @@
             "value" : "Inserisci un URL di tracker per riga."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1行に1つずつトラッカーURLを入力してください。"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20058,6 +22128,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Inserisci gli URL del tracker"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカーURLを入力"
           }
         },
         "pl" : {
@@ -20118,6 +22194,12 @@
             "value" : "Aggiungi tracker"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカーを追加"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20174,6 +22256,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aggiungi tracker"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカーを追加"
           }
         },
         "pl" : {
@@ -20234,6 +22322,12 @@
             "value" : "Puoi aggiungere manualmente tracker modificando questa pagina"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このページを編集して手動でトラッカーを追加できます"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20290,6 +22384,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nessun tracker"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカーがありません"
           }
         },
         "pl" : {
@@ -20350,6 +22450,12 @@
             "value" : "Riannuncia tutto"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて再アナウンス"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20406,6 +22512,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Rimuovi tracker"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラッカーを削除"
           }
         },
         "pl" : {
@@ -20466,6 +22578,12 @@
             "value" : "Sei sicuro di voler rimuovere i tracker selezionati?"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択したトラッカーを削除しますか？"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20522,6 +22640,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aggiungi fonte"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ソースを追加"
           }
         },
         "pl" : {
@@ -20582,6 +22706,12 @@
             "value" : "Fonte locale"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ローカルソース"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20638,6 +22768,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fonte remota"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リモートソース"
           }
         },
         "pl" : {
@@ -20698,6 +22834,12 @@
             "value" : "Trasferimento"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "転送"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20754,6 +22896,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Video"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビデオ"
           }
         },
         "pl" : {
@@ -20814,6 +22962,12 @@
             "value" : "Uscita renderer VLC"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VLCレンダラー出力"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20870,6 +23024,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Server web non disponibile"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Webサーバーは利用できません"
           }
         },
         "pl" : {

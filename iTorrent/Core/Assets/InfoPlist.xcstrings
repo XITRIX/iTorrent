@@ -27,6 +27,12 @@
             "value" : "Metadati BitTorrent"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BitTorrentメタデータ"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -81,6 +87,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iTorrent"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "iTorrent"
@@ -143,6 +155,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "iTorrent usa la rete locale per trovare i dispositivi di riproduzione e trasmettervi video."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iTorrentは、ネットワーク上の再生デバイスを検出して動画をキャストするためにローカルネットワークを使用します。"
           }
         },
         "pl" : {

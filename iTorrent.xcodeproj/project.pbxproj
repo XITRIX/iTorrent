@@ -1763,6 +1763,7 @@
 				de,
 				es,
 				it,
+				ja,
 				pl,
 				ta,
 				tr,
