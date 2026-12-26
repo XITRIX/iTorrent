@@ -68,12 +68,12 @@ extension TorrentService {
     }
 
     func checkTorrentExists(with hash: TorrentHashes) -> Bool {
-        session.torrentsMap[hash] != nil
+        session.torrent(for: hash) != nil
     }
 
     @discardableResult
     func addTorrent(by file: Downloadable, at storage: UUID? = nil) -> Bool {
-        guard session.torrentsMap[file.infoHashes] == nil
+        guard session.torrent(for: file.infoHashes) == nil
         else { return false }
 
         session.addTorrent(file, to: storage ?? preferences.defaultStorage)
@@ -81,7 +81,7 @@ extension TorrentService {
     }
 
     func removeTorrent(by infoHashes: TorrentHashes, deleteFiles: Bool) {
-        guard let handle = session.torrentsMap[infoHashes]
+        guard let handle = session.torrent(for: infoHashes)
         else { return }
 
         let oldSnapshot = handle.snapshot
@@ -122,11 +122,12 @@ extension TorrentService: SessionDelegate {
     }
 
     func torrentManager(_ manager: Session, didRemoveTorrentWithHash hashesData: TorrentHashes) {
-        guard let torrent = torrents[hashesData]
+        // The key can predate the v2 hash of a hybrid torrent added from a magnet link
+        guard let (key, torrent) = torrents.first(where: { $0.key.matches(hashesData) })
         else { return }
 
         torrent.removePublisher.send(torrent)
-        torrents[hashesData] = nil
+        torrents[key] = nil
     }
 
     func torrentManager(_ manager: Session, didReceiveUpdateForTorrent torrent: TorrentHandle) {

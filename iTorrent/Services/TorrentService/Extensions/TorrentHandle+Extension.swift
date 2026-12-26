@@ -67,6 +67,13 @@ extension TorrentHandle {
     }
 }
 
+extension TorrentHashes {
+    /// Matches either hash, since IDs saved before metadata arrived can use the v1 hash of a hybrid torrent
+    func matches(hex: String) -> Bool {
+        (hasV1 && v1.hex == hex) || best.hex == hex
+    }
+}
+
 extension TorrentHandle.Snapshot {
     func didFinishDownloading(from previousSnapshot: TorrentHandle.Snapshot) -> Bool {
         // Restoring saved progress during startup is not a new completion.
